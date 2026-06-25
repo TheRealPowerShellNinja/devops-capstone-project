@@ -1,3 +1,11 @@
+# devops-capstone-project
+
+Customer Accounts RESTful microservice demonstrating Agile planning, test-driven development (TDD), CI/CD, Docker, Kubernetes, OpenShift, and Tekton.
+
+This repository contains my work for the IBM DevOps and Software Engineering Capstone Project. The project demonstrates the complete software development lifecycle, from Agile planning through automated deployment using modern DevOps practices.
+
+---
+
 # DevOps Capstone Template
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
